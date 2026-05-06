@@ -24,3 +24,5 @@ Thumbs.db
 
 # Пользовательские файлы
 tmp_data.txt
+.env
+.env
